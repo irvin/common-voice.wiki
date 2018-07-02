@@ -1,1 +1,0 @@
-some common voice event related memo
